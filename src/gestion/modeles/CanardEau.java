@@ -1,4 +1,4 @@
-package modeles;
+package gestion.modeles;
 
 public class CanardEau extends CanardDeCombat {
     private int pressionJet;

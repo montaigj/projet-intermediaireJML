@@ -1,4 +1,4 @@
-package modeles;
+package gestion.modeles;
 
 public abstract class CanardDeCombat {
     // Attributs privés d'instance

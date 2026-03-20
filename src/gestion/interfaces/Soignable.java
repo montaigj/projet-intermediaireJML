@@ -1,4 +1,4 @@
-package interfaces;
+package gestion.interfaces;
 
 public interface Soignable {
     void soigner();

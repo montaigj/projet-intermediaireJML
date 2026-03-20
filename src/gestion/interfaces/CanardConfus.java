@@ -1,4 +1,4 @@
-package interfaces;
+package gestion.interfaces;
 
 public interface CanardConfus {
     boolean estConfus();

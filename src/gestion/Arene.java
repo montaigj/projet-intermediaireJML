@@ -1,6 +1,7 @@
 package gestion;
 
-import modeles.CanardDeCombat;
+import gestion.gestion.Equipe;
+import gestion.modeles.CanardDeCombat;
 
 public class Arene {
     public static void duel(Equipe e1, Equipe e2) {

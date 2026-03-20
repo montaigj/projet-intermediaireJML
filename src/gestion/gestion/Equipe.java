@@ -1,8 +1,9 @@
-package gestion;
+package gestion.gestion;
 
-import modeles.CanardDeCombat;
 import java.util.ArrayList;
 import java.util.List;
+
+import gestion.modeles.CanardDeCombat;
 
 public class Equipe {
     private String nom;
