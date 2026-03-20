@@ -1,10 +1,10 @@
-import gestion.gestion.Arene;
-import gestion.gestion.Equipe;
-import gestion.modeles.CanardClassique;
-import gestion.modeles.CanardDeCombat;
-import gestion.modeles.CanardEau;
-import gestion.modeles.CanardFeu;
-import gestion.modeles.CanardPlante;
+import gestion.Arene;
+import gestion.Equipe;
+import modeles.CanardClassique;
+import modeles.CanardDeCombat;
+import modeles.CanardEau;
+import modeles.CanardFeu;
+import modeles.CanardPlante;
 
 public class Main{
     public static void main(String[] args) {

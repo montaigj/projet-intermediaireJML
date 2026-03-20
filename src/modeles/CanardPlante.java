@@ -1,4 +1,4 @@
-package gestion.modeles;
+package modeles;
 
 public class CanardPlante extends CanardDeCombat {
 

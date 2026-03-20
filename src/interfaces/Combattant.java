@@ -1,4 +1,4 @@
-package gestion.interfaces;
+package interfaces;
 
 public interface Combattant {
     void attaquer(Combattant cible);

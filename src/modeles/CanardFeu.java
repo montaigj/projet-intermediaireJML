@@ -1,4 +1,4 @@
-package gestion.modeles;
+package modeles;
 
 public class CanardFeu extends CanardDeCombat {
     private double intensiteFlamme;
